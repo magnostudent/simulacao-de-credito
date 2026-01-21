@@ -1,0 +1,48 @@
+{
+  "config": {
+    "admin_senha": "admin123",
+    "juros_padrao": 30,
+    "juros_atraso": 50,
+    "parcelas_maximas": 2,
+    "moeda": "BRL",
+    "ultimo_backup": "2024-01-01"
+  },
+  "financeiro": {
+    "caixa_disponivel": 10000,
+    "valor_investido": 0,
+    "juros_recebidos": 0,
+    "historico": []
+  },
+  "clientes": [
+    {
+      "id": "CLT-001",
+      "nome": "Cinthia Silva",
+      "data_cadastro": "2024-01-15",
+      "telefone": "(11) 99999-9999",
+      "email": "cinthia@email.com",
+      "dividas": [
+        {
+          "id": "DIV-001",
+          "descricao": "Empréstimo para curso",
+          "valor_emprestado": 500,
+          "data_emprestimo": "2024-01-15",
+          "parcelas": 2,
+          "parcelas_pagas": 1,
+          "juros_total": 150,
+          "juros_pagos": 75,
+          "valor_parcela": 325,
+          "valor_total": 650,
+          "status": "uma_parcela_paga",
+          "historico_pagamentos": [
+            {
+              "data": "2024-02-15",
+              "valor": 325,
+              "tipo": "parcela",
+              "juros_inclusos": 75
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Simulação de Crédito</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💰</text></svg>">
+</head>
+<body>
+    <div class="container" id="app">
+        <!-- Sistema carrega automaticamente aqui -->
+        <div class="loading-screen">
+            <div class="loading-spinner">
+                <i class="fas fa-coins fa-spin"></i>
+            </div>
+            <h2>Iniciando Sistema de Crédito</h2>
+            <p>Carregando dados do banco local...</p>
+        </div>
+    </div>
+
+    <!-- Modal para login -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2><i class="fas fa-lock"></i> Acesso Administrativo</h2>
+                <button class="modal-close" onclick="fecharLoginModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="senhaAdmin"><i class="fas fa-key"></i> Senha do Administrador</label>
+                    <input type="password" id="senhaAdmin" class="form-input" placeholder="Digite a senha" autofocus>
+                    <small class="form-help">Senha padrão: admin123</small>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-secondary" onclick="fecharLoginModal()">Cancelar</button>
+                    <button class="btn btn-primary" onclick="verificarLogin()">Entrar no Painel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
